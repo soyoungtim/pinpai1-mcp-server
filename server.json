@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.soyoungtim/pinpai1-ruanwen",
   "title": "Pinpai1 Press Release",
-  "description": "Search Chinese media outlets with real prices, place press-release orders and track review and publication status on the Pinpai1 platform.",
+  "description": "Find Chinese media with real prices, place press-release orders and track status.",
   "repository": {
     "url": "https://github.com/soyoungtim/pinpai1-mcp-server",
     "source": "github"
